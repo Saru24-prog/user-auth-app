@@ -10,6 +10,7 @@ app.use(express.json());
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok' }));
 app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/pages', require('./routes/pageRoutes'))
 
 // Error handler: one place for unexpected errors
 app.use((err, req, res, next) => {
